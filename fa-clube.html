@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Fã Clube</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" href="images/logo/logo_coracao.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/logo/logo_coracao.png" sizes="180x180">
+    <link rel="stylesheet" href="css/fa-clube.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "name": "Tayara Andreza",
+                "url": "https://tayaraandreza.com.br/",
+                "logo": "https://tayaraandreza.com.br/images/logo/TAYARA_logo01.png"
+            },
+            {
+                "@type": "WebSite",
+                "name": "Tayara Andreza",
+                "url": "https://tayaraandreza.com.br/",
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Tayara Andreza",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://tayaraandreza.com.br/images/logo/TAYARA_logo01.png"
+                    }
+                }
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <header class="fanclub-header">
+        <div class="fanclub-title-wrap">
+            <p class="fanclub-kicker">Comunidade oficial</p>
+            <h1>Central de Fãns da Tayara Andreza</h1>
+        </div>
+
+        <div class="fanclub-search">
+            <span class="fanclub-search-icon" aria-hidden="true">&#128269;</span>
+            <input id="fanclubSearchInput" type="search" placeholder="Pesquisar fãs e fã-clubes..." aria-label="Pesquisar fãs e fã-clubes" autocomplete="off">
+            <div id="fanclubSearchResults" class="fanclub-search-results" hidden></div>
+        </div>
+
+        <div class="fanclub-user">
+            <span id="fanclubUserName">Olá, fã!</span>
+            <button type="button" class="avatar-label" id="avatarToggle" aria-label="Abrir menu do usuário" aria-expanded="false">
+                <img id="fanclubUserPhoto" alt="Foto do usuário" hidden>
+                <span id="avatarPlaceholder" class="avatar-placeholder">+</span>
+            </button>
+
+            <div class="fanclub-menu" id="fanclubMenu" hidden>
+                <a href="perfil.html" class="fanclub-menu-item">Perfil</a>
+                <button type="button" id="logoutButton" class="fanclub-menu-item">Sair</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="fanclub-main">
+        <div class="fanclub-layout">
+            <section class="fanclub-message">
+                <p class="fanclub-message-label">Bem-vindo ao seu espaço VIP</p>
+                <h2>Fique por dentro de tudo e oficialize seu fã-clube com estilo</h2>
+                <p class="fanclub-description">Tenha benefícios exclusivos, acompanhe novidades da artista e participe de sorteios especiais de camarim. Quanto mais ativo o seu fã-clube, maior sua presença na comunidade.</p>
+
+                <div class="fanclub-quick-points" aria-label="Destaques rápidos">
+                    <span>Benefícios exclusivos</span>
+                    <span>Prioridade em campanhas</span>
+                    <span>Mais visibilidade</span>
+                </div>
+
+                <a href="oficializar-fa-clube.html" class="fanclub-register-btn">Cadastrar Fã Clube</a>
+                <p class="fanclub-alert">Dica: se você tiver fã-clube no Instagram e no TikTok, cadastre os dois para dobrar suas chances em ações promocionais.</p>
+            </section>
+
+            <aside class="fanclub-sidepanel" aria-label="Destaques da comunidade">
+                <article class="fanclub-highlight-card compact">
+                    <h3>Vantagens para fã-clubes oficiais</h3>
+                    <ul>
+                        <li>Prioridade em sorteios exclusivos</li>
+                        <li>Acesso antecipado a novidades</li>
+                        <li>Maior visibilidade na comunidade</li>
+                    </ul>
+                </article>
+
+                <article class="fanclub-highlight-card compact">
+                    <h3>Como oficializar</h3>
+                    <ol class="fanclub-steps">
+                        <li>Clique em <strong>Cadastrar Fã Clube</strong>.</li>
+                        <li>Preencha os dados e envie para análise.</li>
+                        <li>Aguarde nosso contato via WhatsApp com as orientações para a premiação.</li>
+                    </ol>
+                </article>
+            </aside>
+        </div>
+    </main>
+
+    <script src="js/runtime-config.js?v=20260307-6"></script>
+    <script src="js/api-client.js?v=20260307-6"></script>
+    <script src="js/fetch-guard.js?v=20260307-6"></script>
+    <script src="js/fa-clube.js?v=20260307-6"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+    
+    <!-- Home Page -->
+    <url>
+        <loc>https://tayaraandreza.com.br/</loc>
+        <lastmod>2026-03-07</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://tayaraandreza.com.br/images/logo/TAYARA_logo01.png</image:loc>
+            <image:title>Logo Tayara Andreza</image:title>
+        </image:image>
+        <video:video>
+            <video:thumbnail_loc>https://tayaraandreza.com.br/images/logo/TAYARA_logo01.png</video:thumbnail_loc>
+            <video:title>Apresentação Tayara Andreza - Cantora de Brega Romântico</video:title>
+            <video:description>Vídeo de apresentação da cantora e artista Tayara Andreza especializada em brega romântico</video:description>
+        </video:video>
+    </url>
+
+</urlset>
